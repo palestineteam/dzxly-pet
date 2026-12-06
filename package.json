@@ -1,0 +1,10 @@
+{
+  "name": "dzxly-pet-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Image API untuk fitur pet Dzxly AI (SVG -> PNG)",
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2"
+  },
+  "engines": { "node": ">=18" }
+}
